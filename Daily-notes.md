@@ -18,3 +18,5 @@ Ik werkte stap voor stap en als ik iets niet goed snapte, ging ik googelen of vr
 
 **Bron:**  
 [https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file](https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file)
+
+
